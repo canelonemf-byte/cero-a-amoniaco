@@ -1,0 +1,7 @@
+{
+  "modo_duplicados": "avisar",
+  "prohibidos_heredados": [
+    "simulacion_local/estado_cero_a.bak_2026-10-26.json"
+  ],
+  "exigir_etiquetas_docs": false
+}
